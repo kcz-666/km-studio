@@ -1,6 +1,6 @@
 // 自动生成，请勿手改。改文案请编辑 data/curated.json
 window.KM_PROJECTS = {
-  "generated_at": "2026-12-04T03:02:06.692Z",
+  "generated_at": "2026-12-05T10:28:30.107Z",
   "has_live_stats": true,
   "projects": [
     {
